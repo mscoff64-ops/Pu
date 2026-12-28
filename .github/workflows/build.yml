@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o "PurchaseTrackerAndroid (1).zip" -d project
+        run: unzip -o "*.zip" -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
